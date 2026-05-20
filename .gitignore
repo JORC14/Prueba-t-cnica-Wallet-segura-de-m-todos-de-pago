@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+wallet.db
+*.sqlite
+*.sqlite3
+node_modules/
+dist/
+.vite/
+coverage/
+backend/.venv/
+frontend/.env
